@@ -48,15 +48,6 @@ Built as our final-year B.E. (ECE) major project at Jyothy Institute of Technolo
 
 **Wiring:** ESP32 3.3 V/GND → TCA9548A VIN/GND; ESP32 GPIO21/22 → TCA9548A SDA/SCL. Each MPU9250's SDA/SCL goes to the matching SDx/SCx channel of the mux, with power and ground shared.
 
-## Repository contents
-
-```
-docs/project-report.pdf    Full project report
-images/                    Photos and diagrams
-```
-
-The firmware and Blender source code are kept private.
-
 ## Development journey
 
 The suit was built up one step at a time:
